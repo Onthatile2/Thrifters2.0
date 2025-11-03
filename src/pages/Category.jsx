@@ -48,6 +48,14 @@ export default function Category() {
 
   return (
     <div>
+      <h1 className="black-friday">BLACK FRIDAY!!!!!!!!!!!!! 80% OFF </h1>
+      <h2 className="text-center mb-2">Discover more. Spend less.</h2>
+      <div className="d-flex justify-content-center gap-2 mb-4 flex-wrap">
+        <Link to="/category/men's%20clothing" className="btn btn-outline-secondary btn-sm">Men's Clothing</Link>
+        <Link to="/category/women's%20clothing" className="btn btn-outline-secondary btn-sm">Women's Clothing</Link>
+        <Link to="/category/jewelery" className="btn btn-outline-secondary btn-sm">Jewellery</Link>
+        <Link to="/category/electronics" className="btn btn-outline-secondary btn-sm">Electronics</Link>
+      </div>
       <h2 className="text-center mb-3">{decoded}</h2>
       <div className="row">
         {items.map((product) => (
